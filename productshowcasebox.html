@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Galaxy Watch6 Product Card</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f2f2f2;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .card {
+      width: 320px;
+      background: #fff;
+      border: 3px solid #ccc;
+      border-radius: 12px;
+      box-shadow: 0 6px 16px rgba(0,0,0,0.1);
+      overflow: hidden;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .product-image {
+      width: 100%;
+      height: auto;
+      border-radius: 8px;
+      display: block;
+    }
+
+    .header {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .logo {
+      width: 32px;
+      height: 32px;
+      object-fit: contain;
+    }
+
+    .title {
+      font-size: 16px;
+      font-weight: bold;
+      margin: 0;
+    }
+
+    .desc {
+      font-size: 14px;
+      color: #555;
+      margin: 0;
+    }
+
+    .price-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .price {
+      font-size: 18px;
+      font-weight: bold;
+      color: #0a6a4a;
+    }
+
+    .old-price {
+      font-size: 13px;
+      color: #888;
+      text-decoration: line-through;
+    }
+
+    .rating {
+      font-size: 13px;
+      font-weight: bold;
+      color: #127252;
+    }
+
+    .badge {
+      color: #127252;
+      font-size: 16px;
+      padding: 6px 10px;
+      border-radius: 8px;
+      text-align: center;
+      width: fit-content;
+    }
+  </style>
+</head>
+<body>
+  <div class="card" role="region" aria-label="Galaxy Watch6 product card">
+    <img class="product-image"
+         src="https://rukminim2.flixcart.com/image/612/612/xif0q/smartwatch/w/x/h/-original-imahfa7xspmxemvj.jpeg"
+         alt="Galaxy Watch6 LTE 44mm Graphite">
+
+    <div class="header">
+      <h3 class="title">SAMSUNG Galaxy Watch6 LTE</h3>
+    </div>
+
+    <p class="desc">Graphite strap, 44mm</p>
+    <div class="rating">4.3 ★ (973)</div>
+    <img class="logo"
+           src="https://static-assets-web.flixcart.com/fk-p-linchpin-web/fk-cp-zion/img/fa_62673a.png"
+           alt="Flipkart Assured">
+    <div class="price-row">
+      <div>
+        <div class="price">₹18,999</div>
+        <span class="old-price">₹41,999</span>
+      </div>
+    </div>
+
+    <div class="badge">Bank Offer</div>
+  </div>
+</body>
+</html>
